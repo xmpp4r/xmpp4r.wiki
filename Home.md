@@ -1,0 +1,1 @@
+Welcome to the xmpp4r wiki!
