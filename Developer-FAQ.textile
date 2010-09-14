@@ -60,4 +60,10 @@ h3. Use and keep your fork current with the master Git repository
 
 A key difference between a Git fork, when compared to either a simple Git clone, or an SVN checkout, is that your fork will never keep itself up to date with the master repo unless you do it.  Fortunately, there is a simple tool to help you do this.  Your fork is separate and equal to the master in Git terms so if you want to track changes to the master you can create a tracking branch in your forked repo and merge those changes into your fork's master branch whenever you want to commit something.
 
-(If you prefer to work in a model that is much more similar to the traditional SVN model, or you don't want to change code but just want to track it locally, feel free to clone the master directly with 'git clone git://github.com/ln/xmpp4r.git', and then a simple 'git pull' anytime on the master branch will keep you up to date with the latest and greatest)
+Note:
+
+If you prefer to work in a model that is much more similar to the traditional SVN model, or you don't want to change code but just want to track it locally, feel free to clone the master directly with:
+
+<pre><code>git clone git://github.com/ln/xmpp4r.git</code></pre>
+
+and then a simple 'git pull' anytime on the master branch will keep you up to date with the latest and greatest.
