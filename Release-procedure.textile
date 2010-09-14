@@ -6,6 +6,7 @@ Based on a "nice formalization":https://mail.gna.org/public/xmpp4r-devel/2008-08
 # Add date to _CHANGELOG_
 # Parse through *git log* and make sure any big changes are added to _CHANGELOG_
 # Update the _gemspec_ (critical!) with *rake gem:update_gemspec* otherwise the gem will not have the current ver num.
+# Replace _setup.rb_ with the newest version
 # *git commit* and *git push* those changes
 # Add tag for release with *git tag v0.x.x*
 # *git push --tags*
