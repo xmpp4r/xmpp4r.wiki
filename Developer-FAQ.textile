@@ -27,7 +27,7 @@ I highly recommend the following additional global config tips for Git:
 
 h2. So what will the development process look like now?
 
-Git allows for entirely new workflows and can be used in a myriad of ways.  For now lets stick to a simple model and I recommend development using two techniques:
+Git allows for entirely new workflows and can be used in a myriad of ways.  For now lets stick to a simple workflow model:
 
 
 h3. Forking your own Git repo from the master and creating your first commit
@@ -39,11 +39,17 @@ This approach gives you your very own copy of the repo that is linked to the mas
 * Click the 'fork' button (This will make a server copy of the repo, linked to its parent, under your account)
 * View your copy of the repo at http://github.com/YOURGITHUBUSERNAME/xmpp4r/tree/master
 * Click on the link that says : "Your Clone URL", copy and paste this into your terminal window.
-* You will start out on the master branch.  This is where your commits should end up.  Any private branches you create will likely not be seen by others.
+* You will start out on the 'master' branch.  This is where your commits should end up eventually.  Any private branches you create will likely not be seen by others.
+* Create a working or 'topic' branch with 'git checkout -b my_new_branch_name master'.  You'll now be on the new branch.
 * Hack. Commit. Hack. Commit. Hack. Commit. etc...
+* Stand back and admire your new code.  Make sure you have tests, comments, docs created and 'rake test' still passes.
+* 'git checkout master'
+* 'git pull'
+* 'git merge my_new_branch_name'
 * 'git push' # pushes your code back to your fork on GitHub
-* Send a URL for your commit to the xmpp4r devel list for review.  If noone has any issues or changes for you then:
+* Go visit GitHub, look at your commit, and send a URL for your commit to the 'xmpp4r-devel AT gna DOT org'  devel list for review.  If no-one has any issues or changes for you then:
 * Go to the github site for your fork and click 'pull request'.  This sends a message to those users you specify.  'ln' is Lucas' account and is the 'master' repo for us.  (Equivalent to the central repo in the SVN world).
 * Lucas, or one of us, will review your changes, and pull them into the master.
+* You can track progress of your fork against the master here:  http://github.com/ln/xmpp4r/network
 
 h3. Cloning the master Git repoistory
