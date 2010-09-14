@@ -30,7 +30,7 @@ h2. So what will the development process look like now?
 Git allows for entirely new workflows and can be used in a myriad of ways.  For now lets stick to a simple model and I recommend development using two techniques:
 
 
-1) Forking
+h3. Forking your own Git repo from the master
 
 This approach gives you your very own copy of the repo that is linked to the master.  This is preferred since it allows us to easily do Git to Git merges which is where Git shines.  There is no need to generate a patch file, or email anything.
 
@@ -47,4 +47,4 @@ This approach gives you your very own copy of the repo that is linked to the mas
 - Go to the github site for your fork and click 'pull request'.  This sends a message to those users you specify.  'ln' is Lucas' account and is the 'master' repo for us.  (Equivalent to the central repo in the SVN world).
 - Lucas, or one of us, will review your changes, and pull them into the master.
 
-2) Cloning Master Git Repo
+h3. Cloning the master Git repoistory
