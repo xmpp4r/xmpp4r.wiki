@@ -1,1 +1,9 @@
 Welcome to the xmpp4r wiki!
+
+This Git repo is a probationary official copy of the xmpp4r project at http://home.gna.org/xmpp4r
+
+During this period we encourage people to fork this repo and provide pull requests and patches against it.  All patches provided will be mirrored back to the official SVN repository until such time as we deem this test is complete.
+
+Thanks, and we look forward to you helping to make this a successful transition.
+
+The Management
