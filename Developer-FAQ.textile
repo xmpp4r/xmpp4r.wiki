@@ -12,11 +12,11 @@ h2. How should I configure Git before development?
 
 The following config is mandatory:
 
-{{{
+<pre><code>
 # personalize these with your own name and email address
 git config --global user.name "My Full Name"
 git config --global user.email "someone@example.com"
-}}}
+</code></pre>
 
 I highly recommend the following additional global config tips for Git:
 "http://rails.wincent.com/wiki/Git_quickstart":http://rails.wincent.com/wiki/Git_quickstart
@@ -24,7 +24,7 @@ I highly recommend the following additional global config tips for Git:
 
 
 h2. So what will the development process look like now?
---
+
 Git allows for entirely new workflows and can be used in a myriad of ways.  For now lets stick to a simple model and I recommend development using two techniques:
 
 
