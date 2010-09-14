@@ -4,25 +4,26 @@ I will leave the installation and configuration of Git for you to figure out.
 
 Git Home Page : "http://git.or.cz/":http://git.or.cz/
 
-h2. How should I configure Git before development?
-
-The following config is mandatory:
-
-  # personalize these with your own name and email address
-  git config --global user.name "My Full Name"
-  git config --global user.email "someone@example.com"
-
-I highly recommend the following additional global config tips for Git:
-
-"http://rails.wincent.com/wiki/Git_quickstart":http://rails.wincent.com/wiki/Git_quickstart
-"http://rails.wincent.com/tags/git?type=article":http://rails.wincent.com/tags/git?type=article
-
 This presentation give an excellent and detailed overview of Git:
 
 "http://onrails.org/articles/2008/06/01/railsconf-2008-git-talk-by-scot-chacon-video":http://onrails.org/articles/2008/06/01/railsconf-2008-git-talk-by-scot-chacon-video
 
+h2. How should I configure Git before development?
 
-So what will the development process look like now?
+The following config is mandatory:
+
+{{{
+# personalize these with your own name and email address
+git config --global user.name "My Full Name"
+git config --global user.email "someone@example.com"
+}}}
+
+I highly recommend the following additional global config tips for Git:
+"http://rails.wincent.com/wiki/Git_quickstart":http://rails.wincent.com/wiki/Git_quickstart
+"http://rails.wincent.com/tags/git?type=article":http://rails.wincent.com/tags/git?type=article
+
+
+h2. So what will the development process look like now?
 --
 Git allows for entirely new workflows and can be used in a myriad of ways.  For now lets stick to a simple model and I recommend development using two techniques:
 
