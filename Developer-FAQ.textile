@@ -19,7 +19,9 @@ git config --global user.email "someone@example.com"
 </code></pre>
 
 I highly recommend the following additional global config tips for Git:
+
 "http://rails.wincent.com/wiki/Git_quickstart":http://rails.wincent.com/wiki/Git_quickstart
+
 "http://rails.wincent.com/tags/git?type=article":http://rails.wincent.com/tags/git?type=article
 
 
