@@ -1,0 +1,39 @@
+How do I get and install Git?:
+--
+
+I will leave the installation and configuration of Git to you to figure out.
+
+Git:
+http://git.or.cz/
+
+I highly recommend the following global config tips for Git:
+http://rails.wincent.com/wiki/Git_quickstart
+http://rails.wincent.com/tags/git?type=article
+
+And this presentation give an excellent and detailed overview of Git:
+http://onrails.org/articles/2008/06/01/railsconf-2008-git-talk-by-scot-chacon-video
+
+
+So what will the development process look like now?
+--
+Git allows for entirely new workflows and can be used in a myriad of ways.  For now lets stick to a simple model and I recommend development using two techniques:
+
+
+1) Forking
+
+This approach gives you your very own copy of the repo that is linked to the master.  This is preferred since it allows us to easily do Git to Git merges which is where Git shines.  There is no need to generate a patch file, or email anything.
+
+- Create your account on GitHub
+- View the xmpp4r repo at http://github.com/ln/xmpp4r/tree/master
+- Click the 'fork' button (This will make a server copy of the repo, linked to its parent, under your account)
+- View your copy of the repo at http://github.com/YOURGITHUBUSERNAME/xmpp4r/tree/master
+- Click on the link that says : "Your Clone URL", copy and paste this into your terminal window.
+- You will start out on the master branch.  This is where your commits should end up.  Any private branches you create will likely not be seen by others.
+- Hack Hack Hack
+- Commit Commit Commit
+- 'git push' # pushes your code back to your fork on GitHub
+- Send a URL for your commit to the xmpp4r devel list for review.  If noone has any issues or changes for you then:
+- Go to the github site for your fork and click 'pull request'.  This sends a message to those users you specify.  'ln' is Lucas' account and is the 'master' repo for us.  (Equivalent to the central repo in the SVN world).
+- Lucas, or one of us, will review your changes, and pull them into the master.
+
+2) Cloning Master Git Repo
