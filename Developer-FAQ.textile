@@ -1,16 +1,25 @@
-How do I get and install Git?:
---
+h2. How do I get and install Git?:
 
-I will leave the installation and configuration of Git to you to figure out.
+I will leave the installation and configuration of Git for you to figure out.
 
-Git:  "http://git.or.cz/":http://git.or.cz/
+Git Home Page : "http://git.or.cz/":http://git.or.cz/
 
-I highly recommend the following global config tips for Git:
-http://rails.wincent.com/wiki/Git_quickstart
-http://rails.wincent.com/tags/git?type=article
+h2. How should I configure Git before development?
 
-And this presentation give an excellent and detailed overview of Git:
-http://onrails.org/articles/2008/06/01/railsconf-2008-git-talk-by-scot-chacon-video
+The following config is mandatory:
+
+  # personalize these with your own name and email address
+  git config --global user.name "My Full Name"
+  git config --global user.email "someone@example.com"
+
+I highly recommend the following additional global config tips for Git:
+
+"http://rails.wincent.com/wiki/Git_quickstart":http://rails.wincent.com/wiki/Git_quickstart
+"http://rails.wincent.com/tags/git?type=article":http://rails.wincent.com/tags/git?type=article
+
+This presentation give an excellent and detailed overview of Git:
+
+"http://onrails.org/articles/2008/06/01/railsconf-2008-git-talk-by-scot-chacon-video":http://onrails.org/articles/2008/06/01/railsconf-2008-git-talk-by-scot-chacon-video
 
 
 So what will the development process look like now?
