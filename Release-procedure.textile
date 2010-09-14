@@ -1,0 +1,21 @@
+Based on a ''nice formalization'':https://mail.gna.org/public/xmpp4r-devel/2008-08/msg00017.html by Glenn Rempe:
+
+# 'git pull' to get latest code (I pushed a few tiny text related changes this evening)
+# fix the erroring out test.  get clean pass with 'rake test'
+# Update version # to 0.3.3 in lib/xmpp4r/xmpp4r.rb
+# Add date to CHANGELOG next to version 0.3.3
+# Parse through 'git log' and make sure any big changes are added to CHANGELOG for 0.3.3
+# Update the gemspec (critical!) with 'rake gem:update_gemspec' otherwise the gem will not have the current ver num.
+# 'git commit' and 'git push' those changes
+# Add tag for release with 'git tag v0.3.3'
+# 'git push --tags'
+# clean up with
+# generate the gem and tarball with
+## cleanup in prep for gem/tarball generation with 'rake clobber'
+## generate the gem and tarball files with 'rake package' which puts generated files in 'pkg' dir.
+## Upload both files as a new release in RubyForge.
+## Generate the rdoc files
+## upload the rdoc files to rubyforge replacing the existing ones.
+# Upload both files as a new release in gna.org
+# upload the rdoc files to gna.org replacing the existing ones.
+# Have a beer.
