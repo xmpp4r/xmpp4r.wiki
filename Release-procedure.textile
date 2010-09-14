@@ -1,18 +1,18 @@
 Based on a "nice formalization":https://mail.gna.org/public/xmpp4r-devel/2008-08/msg00017.html by Glenn Rempe:
 
 # @git pull@ to get latest code
-# fix the erroring out tests.  get clean pass with *rake test*
+# fix the erroring out tests.  get clean pass with @rake test@
 # Update version number in _lib/xmpp4r/xmpp4r.rb_
 # Add date to _CHANGELOG_
-# Parse through *git log* and make sure any big changes are added to _CHANGELOG_
-# Update the _gemspec_ (critical!) with *rake gem:update_gemspec* otherwise the gem will not have the current ver num.
+# Parse through @git log@ and make sure any big changes are added to _CHANGELOG_
+# Update the _gemspec_ (critical!) with @rake gem:update_gemspec@ otherwise the gem will not have the current ver num.
 # Replace _setup.rb_ with the newest version
-# *git commit* and *git push* those changes
-# Add tag for release with *git tag v0.x.x*
-# *git push --tags*
+# @git commit@ and @git push@ those changes
+# Add tag for release with @git tag v0.x.x@
+# @git push --tags@
 # clean up/generate the gem and tarball with:
-## cleanup in prep for gem/tarball generation with *rake clobber*
-## generate the gem, tarball and zip files with *rake package* which puts generated files in _pkg/_ dir.
+## cleanup in prep for gem/tarball generation with @rake clobber@
+## generate the gem, tarball and zip files with @rake package@ which puts generated files in _pkg/_ dir.
 ## Upload files as a new release in _RubyForge_
 ## Upload files as a new release in _gna.org_
 # Generate the _rdoc_ files
