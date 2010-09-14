@@ -6,7 +6,7 @@ Git Home Page : "http://git.or.cz/":http://git.or.cz/
 
 This presentation give an excellent and detailed overview of Git:
 
-"http://onrails.org/articles/2008/06/01/railsconf-2008-git-talk-by-scot-chacon-video":http://onrails.org/articles/2008/06/01/railsconf-2008-git-talk-by-scot-chacon-video
+"http://www.gitcasts.com/git-talk":http://www.gitcasts.com/git-talk
 
 h2. How is Git different than Subversion?
 
