@@ -11,10 +11,9 @@ Based on a "nice formalization":https://mail.gna.org/public/xmpp4r-devel/2008-08
 # *git push --tags*
 # clean up/generate the gem and tarball with:
 ## cleanup in prep for gem/tarball generation with *rake clobber*
-## generate the gem and tarball files with *rake package* which puts generated files in _pkg/_ dir.
-## Upload both files as a new release in _RubyForge_
-## Generate the _rdoc_ files
-## upload the rdoc files to _RubyForge_ replacing the existing ones
-# Upload both files as a new release in _gna.org_
+## generate the gem, tarball and zip files with *rake package* which puts generated files in _pkg/_ dir.
+## Upload files as a new release in _RubyForge_
+## Upload files as a new release in _gna.org_
+# Generate the _rdoc_ files
 # upload the rdoc files to _gna.org_ replacing the existing ones
 # Have a beer
