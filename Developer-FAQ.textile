@@ -3,8 +3,7 @@ How do I get and install Git?:
 
 I will leave the installation and configuration of Git to you to figure out.
 
-Git:
-http://git.or.cz/
+Git:  "http://git.or.cz/":http://git.or.cz/
 
 I highly recommend the following global config tips for Git:
 http://rails.wincent.com/wiki/Git_quickstart
