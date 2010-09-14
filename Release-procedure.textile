@@ -17,4 +17,5 @@ Based on a "nice formalization":https://mail.gna.org/public/xmpp4r-devel/2008-08
 ## Upload files as a new release in _gna.org_
 # Generate the _rdoc_ files
 # upload the rdoc files to _gna.org_ replacing the existing ones
+# Send announcement to xmpp4r-devel@, possibly jdev@ and ruby-talk@
 # Have a beer
