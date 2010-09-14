@@ -1,6 +1,6 @@
 Based on a "nice formalization":https://mail.gna.org/public/xmpp4r-devel/2008-08/msg00017.html by Glenn Rempe:
 
-# *git pull* to get latest code
+# @git pull@ to get latest code
 # fix the erroring out tests.  get clean pass with *rake test*
 # Update version number in _lib/xmpp4r/xmpp4r.rb_
 # Add date to _CHANGELOG_
