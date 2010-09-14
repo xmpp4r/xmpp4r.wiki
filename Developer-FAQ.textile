@@ -73,4 +73,4 @@ If you want to submit patches you should not make commits on the master branch. 
 
 <pre><code>git format-patch master</code></pre>
 
-This will generate one Git patch file for each commit on your topic branch and you can then email those to the devel list.
+This will generate one Git patch file for each commit on your topic branch and you can then email those to the devel list.  Don't merge these commits with your master branch.  Later, when your patches are accepted and merged to the master you'll see them show up on your local master with a 'git pull' on your master branch.
