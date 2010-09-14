@@ -1,4 +1,4 @@
-Based on a ''nice formalization'':https://mail.gna.org/public/xmpp4r-devel/2008-08/msg00017.html by Glenn Rempe:
+Based on a "nice formalization":https://mail.gna.org/public/xmpp4r-devel/2008-08/msg00017.html by Glenn Rempe:
 
 # 'git pull' to get latest code (I pushed a few tiny text related changes this evening)
 # fix the erroring out test.  get clean pass with 'rake test'
