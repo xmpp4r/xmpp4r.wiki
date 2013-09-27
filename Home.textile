@@ -2,7 +2,7 @@ h2. Welcome to the xmpp4r wiki!
 
 This Git repo is an official copy of the xmpp4r project at "http://xmpp4r.github.io":http://xmpp4r.github.io
 
-We encourage people to fork this repo and provide pull requests and patches against it.  All patches provided will be mirrored back to the official SVN repository until such time as we deem this test is complete and SVN is no longer needed to be maintained.
+We encourage people to fork this repo and provide pull requests and patches against it. 
 
 h2.  How can I learn more about development on this project?
 
