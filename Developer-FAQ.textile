@@ -8,10 +8,6 @@ This presentation give an excellent and detailed overview of Git:
 
 "http://www.gitcasts.com/git-talk":http://www.gitcasts.com/git-talk
 
-h2. How is Git different than Subversion?
-
-"http://git.or.cz/course/svn.html":http://git.or.cz/course/svn.html
-
 h2. How should I configure Git before development?
 
 The following config is mandatory:
@@ -39,7 +35,7 @@ h3. Forking your own Git repo from the master and creating your first commit
 This approach gives you your very own copy of the repo that is linked to the master.  This is preferred since it allows us to easily do Git to Git merges which is where Git shines.  There is no need to generate a patch file, or email anything.
 
 * Create your account on GitHub
-* View the xmpp4r repo at http://github.com/ln/xmpp4r/tree/master
+* View the xmpp4r repo at http://github.com/xmpp4r/xmpp4r/tree/master
 * Click the 'fork' button (This will make a server copy of the repo, linked to its parent, under your account)
 * View your copy of the repo at http://github.com/YOURGITHUBUSERNAME/xmpp4r/tree/master
 * Click on the link that says : "Your Clone URL", copy and paste this into your terminal window.
@@ -51,10 +47,9 @@ This approach gives you your very own copy of the repo that is linked to the mas
 * 'git pull'
 * 'git merge my_new_branch_name'
 * 'git push' # pushes your code back to your fork on GitHub
-* Go visit GitHub, look at your commit, and send a URL for your commit to the 'xmpp4r-devel AT gna DOT org'  devel list for review.  If no-one has any issues or changes for you then:
-* Go to the github site for your fork and click 'pull request'.  This sends a message to those users you specify.  'ln' is Lucas' account and is the 'master' repo for us.  (Equivalent to the central repo in the SVN world).
-* Lucas, or one of us, will review your changes, and pull them into the master.
-* You can track progress of your fork against the master here:  http://github.com/ln/xmpp4r/network
+* Go to the github site for your fork and click 'pull request'. 
+* Available contributors, will review your changes, and pull them into the master.
+* You can track progress of your fork against the master here:  http://github.com/xmpp4r/xmpp4r/network
 
 h3. Use and keep your fork current with the master Git repository
 
@@ -77,7 +72,7 @@ The steps above look complicated when you read them. But once you do them once o
 
 However, If you prefer to work in a model that is much more similar to the traditional SVN model, or you don't want to change code but just want to track it locally, feel free to clone the master directly with:
 
-<pre><code>git clone git://github.com/ln/xmpp4r.git</code></pre>
+<pre><code>git clone git://github.com/xmpp4r/xmpp4r.git</code></pre>
 
 and then a simple 'git pull' anytime on the master branch will keep you up to date with the latest and greatest.
 
