@@ -6,7 +6,7 @@ We encourage people to fork this repo and provide pull requests and patches agai
 
 h2.  How can I learn more about development on this project?
 
-Please see out "developer FAQ":http://github.com/ln/xmpp4r/wikis/developer-faq
+Please see out "developer FAQ":http://github.com/ln/xmpp4r/wiki/developer-faq
 
 Thanks, and we look forward to you helping to make this a successful transition.
 
